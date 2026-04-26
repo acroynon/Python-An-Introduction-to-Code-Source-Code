@@ -1,0 +1,17 @@
+import random;
+
+print("Guess my number (0-100)");
+answer = round(random.random() * 100);
+
+playing = True;
+
+while playing:
+    guess = input("Enter your guess? ");
+    guess = int(guess);
+
+    if guess == answer:
+        print("Well done, you guess correctly");
+    elif guess < answer:
+        print("Your guess was too low");
+    else:
+        print("Your guess was too high");

@@ -1,0 +1,5 @@
+a = {
+    "first_name": "John",
+    "last_name": "Smith",
+    "age": 42
+}

@@ -1,0 +1,1 @@
+raise AttributeError("This is my custom message");

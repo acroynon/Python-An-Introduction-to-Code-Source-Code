@@ -1,0 +1,1 @@
+file = open("new file.txt", "x");
